@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: studentportfolio
-          image: ghcr.io/ngarland-rrc/devops_module6_part3-studentportfolio:b181f8b09dcee0745807f1ea886bf98abc5cb231
+          image: ghcr.io/ngarland-rrc/devops_module6_part3-studentportfolio:81f4ce90a60918d33ee90a5e1dc746943b250c6f
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
