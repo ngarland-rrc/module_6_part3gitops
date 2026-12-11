@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/ngarland-rrc/devops_module6_part3-backend:84aba7345a0601daa48c2c04f33888aed8716e52
+          image: ghcr.io/ngarland-rrc/devops_module6_part3-backend:b181f8b09dcee0745807f1ea886bf98abc5cb231
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
