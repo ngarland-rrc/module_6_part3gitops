@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/ngarland-rrc/devops_module6_part3-transactions:81f4ce90a60918d33ee90a5e1dc746943b250c6f
+          image: ghcr.io/ngarland-rrc/devops_module6_part3-transactions:c09960698fe0a4719a3e621279555f78c68a8b2e
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
